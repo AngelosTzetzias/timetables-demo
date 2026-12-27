@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798397389898,
+  "timestamp": 1798415586516,
   "index": "/timetables-demo/index.html",
   "assetGroups": [
     {
@@ -12,14 +12,15 @@
       },
       "urls": [
         "/timetables-demo/chunk-IFGU66OU.js",
-        "/timetables-demo/chunk-VPKSC53D.js",
+        "/timetables-demo/chunk-LLJE3IR3.js",
         "/timetables-demo/icon-192.png",
         "/timetables-demo/icon-512.png",
         "/timetables-demo/index.html",
-        "/timetables-demo/main-KGY34AEV.js",
+        "/timetables-demo/main-W3RLG3PJ.js",
         "/timetables-demo/manifest.webmanifest",
         "/timetables-demo/polyfills-7RXYUDNF.js",
-        "/timetables-demo/styles-T5E4HY2J.css"
+        "/timetables-demo/styles-PT6ZHHQV.css",
+        "/timetables-demo/worker-5CSYTSWL.js"
       ],
       "patterns": []
     }
@@ -27,14 +28,15 @@
   "dataGroups": [],
   "hashTable": {
     "/timetables-demo/chunk-IFGU66OU.js": "99b79b2d59bdef9eaf68be6e1bfbce786994fc54",
-    "/timetables-demo/chunk-VPKSC53D.js": "da44475c372a60509a9f0772417165ed09000b25",
+    "/timetables-demo/chunk-LLJE3IR3.js": "03d3399bad0ab6f115565e17da4106bf6b28919a",
     "/timetables-demo/icon-192.png": "2fabcb391a2bd651105b01c897af5c3fbbdf98ea",
     "/timetables-demo/icon-512.png": "98d29feba5ff4df969500e4708027eb3a7a5174e",
-    "/timetables-demo/index.html": "c2bbe3aa1bd40117f3e515c319d90fe23b0fedfa",
-    "/timetables-demo/main-KGY34AEV.js": "689a476a4112989edb581321e69a4ccc9a4f8e4d",
+    "/timetables-demo/index.html": "c581de2df5b49e77cb16d3720fb793420030e767",
+    "/timetables-demo/main-W3RLG3PJ.js": "b9484d77d28e120eaaa78a568db7c20bc9e0ebfc",
     "/timetables-demo/manifest.webmanifest": "4631b2ea03338f47627f90b1e69f88d4cadf3ba5",
     "/timetables-demo/polyfills-7RXYUDNF.js": "38c9b370c0e9f9f932fe77ca39c98f09dc174b4d",
-    "/timetables-demo/styles-T5E4HY2J.css": "a945751c45e067d343167e9420ac769761528585"
+    "/timetables-demo/styles-PT6ZHHQV.css": "ffa5e78766a38a748c3e91a29b16fb27911e2518",
+    "/timetables-demo/worker-5CSYTSWL.js": "07521073ea6e75fddcf066fd4a69a8024606c29f"
   },
   "navigationUrls": [
     {
