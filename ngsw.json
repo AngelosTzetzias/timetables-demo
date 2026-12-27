@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798376154576,
+  "timestamp": 1798396071516,
   "index": "/timetables-demo/index.html",
   "assetGroups": [
     {
@@ -12,14 +12,14 @@
       },
       "urls": [
         "/timetables-demo/chunk-IFGU66OU.js",
-        "/timetables-demo/chunk-P2I2J4VV.js",
+        "/timetables-demo/chunk-MVX74QHZ.js",
         "/timetables-demo/icon-192.png",
         "/timetables-demo/icon-512.png",
         "/timetables-demo/index.html",
-        "/timetables-demo/main-DN7O7HYN.js",
+        "/timetables-demo/main-F77G4YIA.js",
         "/timetables-demo/manifest.webmanifest",
         "/timetables-demo/polyfills-7RXYUDNF.js",
-        "/timetables-demo/styles-ZIDOWFF2.css"
+        "/timetables-demo/styles-ZXGMLFNE.css"
       ],
       "patterns": []
     }
@@ -27,14 +27,14 @@
   "dataGroups": [],
   "hashTable": {
     "/timetables-demo/chunk-IFGU66OU.js": "99b79b2d59bdef9eaf68be6e1bfbce786994fc54",
-    "/timetables-demo/chunk-P2I2J4VV.js": "e175a7200e5e3726e8f23ad77bf0e79fe07f0264",
+    "/timetables-demo/chunk-MVX74QHZ.js": "53e7ee594193b1fd1e59defd20b58f67618c89ab",
     "/timetables-demo/icon-192.png": "2fabcb391a2bd651105b01c897af5c3fbbdf98ea",
     "/timetables-demo/icon-512.png": "98d29feba5ff4df969500e4708027eb3a7a5174e",
-    "/timetables-demo/index.html": "376ea51dc87cbbe9e79801dc2608edc6bb234a8e",
-    "/timetables-demo/main-DN7O7HYN.js": "9dbb9fc61d90d74721c42bafda6b15fc66d9c68c",
+    "/timetables-demo/index.html": "f97918bf347fd111245a38a340ffd2b3b9c155bd",
+    "/timetables-demo/main-F77G4YIA.js": "263f6148d652801cd215187d802e751b3a278649",
     "/timetables-demo/manifest.webmanifest": "4631b2ea03338f47627f90b1e69f88d4cadf3ba5",
     "/timetables-demo/polyfills-7RXYUDNF.js": "38c9b370c0e9f9f932fe77ca39c98f09dc174b4d",
-    "/timetables-demo/styles-ZIDOWFF2.css": "61e42d131a1f171d9392735585072f34e789611f"
+    "/timetables-demo/styles-ZXGMLFNE.css": "efa5e56a6f7a6af91c46b07d6d8b177dd146c0b8"
   },
   "navigationUrls": [
     {
