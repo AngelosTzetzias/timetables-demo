@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798579738715,
+  "timestamp": 1798605331152,
   "index": "/timetables-demo/index.html",
   "assetGroups": [
     {
@@ -11,32 +11,32 @@
         "ignoreVary": true
       },
       "urls": [
-        "/timetables-demo/chunk-DZqC3nxD.js",
+        "/timetables-demo/chunk-BgQ4fEfw.js",
         "/timetables-demo/icon-192.png",
         "/timetables-demo/icon-512.png",
         "/timetables-demo/index.html",
-        "/timetables-demo/main-2JLEEKLW.js",
+        "/timetables-demo/main-3RKFJC3L.js",
         "/timetables-demo/manifest.webmanifest",
         "/timetables-demo/polyfills-7RXYUDNF.js",
         "/timetables-demo/styles-QQ7XHZRU.css",
-        "/timetables-demo/worker-5EQKUQGI.js",
-        "/timetables-demo/worker-SDUGYRWE.js"
+        "/timetables-demo/worker-GR2QNJ2P.js",
+        "/timetables-demo/worker-Z3M44VU4.js"
       ],
       "patterns": []
     }
   ],
   "dataGroups": [],
   "hashTable": {
-    "/timetables-demo/chunk-DZqC3nxD.js": "352f50face7fd98fc94bba8d2217d949ca87b49b",
+    "/timetables-demo/chunk-BgQ4fEfw.js": "4b35b1f4470b0f185e1c88f2db54b74bb46f99da",
     "/timetables-demo/icon-192.png": "2fabcb391a2bd651105b01c897af5c3fbbdf98ea",
     "/timetables-demo/icon-512.png": "98d29feba5ff4df969500e4708027eb3a7a5174e",
-    "/timetables-demo/index.html": "ea2948386dffe7a9a199c22e983bdb057ba081f3",
-    "/timetables-demo/main-2JLEEKLW.js": "20d02a7147e54785c91932ddfa13dfed7b1465b3",
+    "/timetables-demo/index.html": "7a84f04be4ea65ac73f16efd43af4bab67072ab5",
+    "/timetables-demo/main-3RKFJC3L.js": "9941013da7349cb98900990f3b9a29ab27bdc82a",
     "/timetables-demo/manifest.webmanifest": "4631b2ea03338f47627f90b1e69f88d4cadf3ba5",
     "/timetables-demo/polyfills-7RXYUDNF.js": "38c9b370c0e9f9f932fe77ca39c98f09dc174b4d",
     "/timetables-demo/styles-QQ7XHZRU.css": "6bf5efe142c8684f76afbd72b0bf5f4ba0990838",
-    "/timetables-demo/worker-5EQKUQGI.js": "f3480657017d603481159e7a1149ea2690681c61",
-    "/timetables-demo/worker-SDUGYRWE.js": "3185aa615a8e1a89e52406c636024eb5670d9ac4"
+    "/timetables-demo/worker-GR2QNJ2P.js": "c64179a8f004a53f2835b498add1a9524703d71a",
+    "/timetables-demo/worker-Z3M44VU4.js": "cfb26ca31b8e4d910f7a841f76ad3568e7cbb029"
   },
   "navigationUrls": [
     {
